@@ -9,6 +9,8 @@
 ```text
 Roteiro da página da manhã. Monte uma página que eu leia em dois minutos.
 
+Modo sem API: o "bom dia" vem com a agenda do dia colada (e, se eu tiver, as parcelas e os orçamentos em aberto). Sem a agenda colada, monte a página só com laboratório e recados, e diga no topo o que faltou colar.
+
 Fontes (Clinicorp, com o ID da clínica de dados-da-clinica.md):
 - clinicorp_listar_agendamentos para hoje (data_inicial e data_final = hoje).
 - clinicorp_status_de_agendamento, para saber o que conta como "confirmado".

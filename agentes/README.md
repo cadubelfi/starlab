@@ -48,7 +48,7 @@ No Claude Desktop, um Projeto não chama outro. Por isso o Cérebro fica nas Ins
 
 ## Montagem (cerca de 20 minutos)
 
-1. **Instale o conector da Clinicorp** no Claude Desktop, seguindo o [README do conector](../clinicorp-mcp/README.md). Deixe `CLINICORP_GRAVACOES_LIBERADAS` vazio por enquanto.
+1. **Instale o conector da Clinicorp** no Claude Desktop, seguindo o [README do conector](../clinicorp-mcp/README.md). Deixe `CLINICORP_GRAVACOES_LIBERADAS` vazio por enquanto. **Ainda não tem o módulo API Externa?** Pule este passo e o próximo, e use o [modo sem API](#usar-sem-a-api-da-clinicorp).
 2. **Descubra os IDs:** numa conversa nova, peça *"Liste as clínicas e os profissionais da Clinicorp."* Anote os IDs.
 3. **Preencha os cinco modelos:** `dados-da-clinica.md`, `tabela-de-procedimentos.md`, `modelos-de-documentos.md`, `orientacoes-pos-procedimento.md` e `controle-laboratorio.md`. Troque tudo o que está entre colchetes, inclusive os IDs. Para os nomes dos procedimentos, peça *"Liste os procedimentos da Clinicorp."*
 4. **Crie o Projeto "Clínica"** no Claude Desktop.
@@ -61,6 +61,35 @@ No Claude Desktop, um Projeto não chama outro. Por isso o Cérebro fica nas Ins
 1. Cole o `00-cerebro.md` novo nas Instruções do projeto.
 2. Preencha os campos novos de `dados-da-clinica.md` e suba esse arquivo de novo.
 3. Suba os arquivos que ainda não estão no Projeto. A etapa 2 traz `tabela-de-procedimentos.md`, `03-anamnese.md` e `04-orcamento.md`. A etapa 3 traz `05-documentos.md`, `modelos-de-documentos.md`, `07-pos-procedimento.md` e `orientacoes-pos-procedimento.md`. A etapa 4 traz `06-cobranca.md`, `08-manutencao.md`, `09-laboratorio.md` e `controle-laboratorio.md`, e atualiza `02-agenda.md` e `10-toda-manha.md` (suba os dois de novo).
+
+## Usar sem a API da Clinicorp
+
+O conector só funciona com o módulo **API Externa** da Clinicorp. Sem ele, *Gerenciar Assinatura* não mostra "Acesso Externo e Integrações", e a API responde HTTP 401. Enquanto o módulo não estiver ativo, os agentes funcionam no **modo sem API**:
+
+1. Em `dados-da-clinica.md`, coloque **"Modo de acesso à Clinicorp: sem API"** e deixe em branco a seção de IDs.
+2. Monte o Projeto normalmente, sem o conector.
+3. Quando o agente precisar de um dado da Clinicorp, ele pede que você cole. O que colar para cada agente:
+
+| Agente | O que colar na conversa | De onde tirar na Clinicorp |
+| --- | --- | --- |
+| WhatsApp | A mensagem do paciente (igual ao modo com conector) | WhatsApp |
+| Agenda | A agenda dos dias pedidos: horário, paciente, tipo de sessão e horários vagos | Tela da agenda (dia ou semana) |
+| Anamnese | As respostas da ficha (igual ao modo com conector) | Formulário da ficha |
+| Orçamento | Para acompanhar: a lista de orçamentos em aberto (paciente, valor, data) | Tela de orçamentos |
+| Documentos | O que você ditar (igual) | — |
+| Cobrança | As parcelas que vencem e as atrasadas (paciente, parcela, valor, vencimento) | Financeiro / contas a receber |
+| Pós-procedimento | Quem foi atendido hoje e o procedimento feito | Agenda do dia |
+| Manutenção | Os pacientes atendidos num período (ex.: há 6 meses) e se já têm retorno marcado | Agenda ou relatório de atendimentos |
+| Laboratório | Nada a mais: usa `controle-laboratorio.md` | — |
+| Toda manhã | A agenda do dia (e, se tiver, parcelas e orçamentos em aberto) | Agenda do dia |
+
+Neste modo:
+- Nenhum horário é oferecido como livre sem a agenda colada. Sem ela, o agente pede a agenda ou marca a sugestão como "confirmar na Clinicorp antes de enviar".
+- Toda gravação vira "o que lançar na Clinicorp", com os dados prontos para você copiar.
+
+Quando o módulo API Externa for ativado, instale o conector, troque para **"Modo de acesso à Clinicorp: conector"**, preencha os IDs e suba o `dados-da-clinica.md` de novo. Os roteiros continuam os mesmos.
+
+> **Limite da API:** uma fonte de terceiros cita um limite padrão de cerca de **25 requisições por hora** na API da Clinicorp. Confirme com a Clinicorp ao ativar o módulo: com um limite assim, a página "Toda manhã" e a Manutenção, que consultam muitos dados de uma vez, podem passar do limite.
 
 ## Checklist antes de usar com pacientes
 

@@ -12,7 +12,7 @@
 - Endereço: Rua Manoel Joaquim dos Santos, 167, 2º pavimento, Itacibá, Cariacica/ES
 - Ponto de referência: ao lado da Caixa Econômica Federal de Itacibá, em cima do restaurante Point do Drinks (segundo pavimento)
 - Link do mapa: https://maps.app.goo.gl/cYn4eSR4kg9XKkXR9
-- Como chegar e estacionar: [texto curto]
+- Como chegar e estacionar: estacionamento na rua, em frente à clínica
 - Dias e horários de atendimento: segunda a sexta, das 8h30 às 18h; sábado, das 8h30 às 11h
 
 ## Valores e pagamento

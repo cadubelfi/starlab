@@ -4,7 +4,7 @@
 > Troque tudo o que está entre colchetes. Não coloque aqui senhas nem o token da Clinicorp.
 
 ## Identificação
-- Nome da clínica: [nome]
+- Nome da clínica: Clínica Odontológica Itacibá
 - Dentista responsável: [nome], CRO [número/UF]
 - Especialidades atendidas: [ex.: clínica geral, ortodontia, implantes]
 

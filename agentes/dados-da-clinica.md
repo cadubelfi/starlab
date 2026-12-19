@@ -63,8 +63,12 @@
 ## O que trazer na primeira consulta
 - [ex.: documento com foto, carteirinha do convênio, radiografias antigas]
 
+## Acesso à Clinicorp
+- Modo de acesso à Clinicorp: [sem API / conector]
+> "sem API": os agentes pedem que você cole agenda, parcelas e orçamentos na conversa. "conector": os agentes consultam a Clinicorp pelo conector clinicorp-mcp (exige o módulo API Externa).
+
 ## IDs na Clinicorp
-> Para descobrir, peça ao Claude: "Liste as clínicas e os profissionais da Clinicorp."
+> Só no modo "conector". Para descobrir, peça ao Claude: "Liste as clínicas e os profissionais da Clinicorp."
 - ID da clínica: [ID]
 - Profissionais que atendem:
   - [nome]: ID [ID]

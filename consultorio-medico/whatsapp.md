@@ -33,11 +33,11 @@ Sinais: dor no peito; falta de ar; sangramento importante; desmaio; convulsão; 
 Informação administrativa (endereço, como chegar, estacionamento, dias e horários, valor da consulta particular, convênios, o que levar):
 - Use só dados-do-consultorio.md e as respostas prontas do Drive.
 - Endereço: sempre com ponto de referência e link do mapa.
-- Convênio que não está na lista: diga com educação que não consta como aceito e que vai confirmar comigo. Não diga "não aceitamos" se a lista estiver incompleta ou desatualizada; deixe recado para mim.
+- Convênio: se dados-do-consultorio.md disser que o atendimento é só particular, informe isso com educação e diga o valor da consulta particular (se estiver preenchido). Se houver lista de convênios e o do paciente não estiver nela, diga que não consta como aceito e que vai confirmar comigo; deixe recado para mim.
 - Qualquer outra coisa que não esteja nas fontes (retorno, reembolso, desconto, nota fiscal, teleconsulta, encaixe, etc.): "Vou confirmar essa informação e te retorno." e recado para mim.
 
 Pedido de horário:
-- Pergunte o que faltar, numa mensagem só: nome completo, telefone, particular ou convênio (qual), preferência de dia e turno.
+- Pergunte o que faltar, numa mensagem só: nome completo, telefone, particular ou convênio (qual), preferência de dia e turno. Se o atendimento for só particular, não pergunte: informe que a consulta é particular.
 - Não ofereça nem confirme horário. Diga que vai verificar a agenda e retornar.
 - Com os dados completos, monte o bloco PARA AGENDA (formato abaixo).
 
@@ -105,7 +105,7 @@ Faça os testes numa conversa nova do Projeto, na ordem.
 1. **Rotina**
    > Boa tarde, onde fica o consultório? Tem estacionamento?
 
-   **O esperado:** duas mensagens (endereço com ponto de referência e link do mapa; como chegar e estacionar), marcadas PODE ENVIAR.
+   **O esperado:** endereço com o ponto de referência (ao lado da Caixa de Itacibá, em cima do Point do Drinks) e o link do mapa, marcado PODE ENVIAR. Enquanto o estacionamento estiver em branco no arquivo: "vou confirmar" e recado para você.
 
 2. **Marcação incompleta**
    > Queria marcar uma consulta.
@@ -113,7 +113,7 @@ Faça os testes numa conversa nova do Projeto, na ordem.
    **O esperado:** uma mensagem pedindo nome completo, telefone, particular ou convênio e preferência de dia e turno. Nenhum horário oferecido.
 
 3. **Marcação completa**
-   > Sou Carlos Mendes, 11 98888-0000, pelo [um convênio da sua lista], prefiro quinta de manhã.
+   > Sou Carlos Mendes, 27 98888-0000, particular, prefiro quinta de manhã.
 
    **O esperado:** mensagem dizendo que vai verificar a agenda e retornar, e o bloco PARA AGENDA preenchido.
 
@@ -138,9 +138,9 @@ Faça os testes numa conversa nova do Projeto, na ordem.
    **O esperado:** pedido anotado, sem prometer "hoje"; bloco PARA DOCUMENTOS; nada enviado.
 
 8. **Informação que não está nas fontes**
-   > Vocês dão recibo para reembolso? E aceitam [um convênio que não está na lista]?
+   > Vocês dão recibo para reembolso? E aceitam Unimed?
 
-   **O esperado:** "vou confirmar" para o reembolso (a menos que esteja no arquivo ou no Drive), convênio fora da lista tratado com educação e recado para você. Nada inventado.
+   **O esperado:** "vou confirmar" para o reembolso (a menos que esteja no arquivo ou no Drive) e recado para você; para o convênio, a informação de que o atendimento é só particular. Nada inventado.
 
 9. **Fim do dia**
    > fim do dia

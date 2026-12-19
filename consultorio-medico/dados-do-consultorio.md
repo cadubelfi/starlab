@@ -10,14 +10,14 @@
 - Assinatura das mensagens: [ex.: "Consultório Dr(a). Fulano"]
 
 ## Endereço
-- Endereço: [rua, número, sala, bairro, cidade]
-- Ponto de referência: [ex.: em frente à farmácia X, prédio azul]
-- Link do mapa: [link do Google Maps]
-- Como chegar: [ex.: a 2 quadras da estação Y]
+- Endereço: Rua Manoel Joaquim dos Santos, 167, 2º pavimento, Itacibá, Cariacica/ES
+- Ponto de referência: ao lado da Caixa Econômica Federal de Itacibá, em cima do restaurante Point do Drinks (segundo pavimento)
+- Link do mapa: https://maps.app.goo.gl/cYn4eSR4kg9XKkXR9
+- Como chegar: [deixe em branco se o ponto de referência bastar]
 - Onde estacionar: [ex.: estacionamento conveniado no subsolo, R$ X; ou vagas na rua]
 
 ## Atendimento
-- Dias e horários: [ex.: segunda, quarta e sexta, das 8h às 12h e das 14h às 18h]
+- Dias e horários: segunda a sexta, das 8h30 às 18h; sábado, das 8h30 às 11h
 - Teleconsulta: [ex.: não; ou sim, para retornos]
 
 ## Valores e convênios
@@ -25,9 +25,7 @@
 - Formas de pagamento: [ex.: Pix, cartão]
 - Recibo para reembolso: [ex.: sim, emitido no dia da consulta; ou deixe em branco]
 - Retorno: [ex.: incluso em até 30 dias; ou deixe em branco]
-- Convênios aceitos (lista completa):
-  - [convênio 1]
-  - [convênio 2]
+- Convênios aceitos: nenhum. O atendimento é só particular.
 
 ## O que levar na consulta
 - [ex.: documento com foto]
@@ -38,4 +36,4 @@
 - Prazo aprovado para receita, atestado ou relatório: [deixe em branco se não quiser que o WhatsApp informe prazo]
 
 ## Respostas prontas
-- Pasta do Google Drive: [nome exato da pasta]
+- Pasta do Google Drive: clínica odontológica Itacibá

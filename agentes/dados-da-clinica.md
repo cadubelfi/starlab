@@ -4,23 +4,24 @@
 > Troque tudo o que está entre colchetes. Não coloque aqui senhas nem o token da Clinicorp.
 
 ## Identificação
-- Nome da clínica: [nome]
-- Dentista responsável: [nome], CRO [número/UF]
+- Nome da clínica: Clínica Odontológica Itacibá
+- Dentista responsável: Dr. Carlos Eduardo Belfi, CRO-ES 3038
 - Especialidades atendidas: [ex.: clínica geral, ortodontia, implantes]
 
 ## Endereço e horários
-- Endereço: [endereço completo, com ponto de referência]
-- Link do mapa: [link]
-- Como chegar e estacionar: [texto curto]
-- Dias e horários de atendimento: [ex.: segunda a sexta, 8h às 12h e 14h às 19h]
+- Endereço: Rua Manoel Joaquim dos Santos, 167, 2º pavimento, Itacibá, Cariacica/ES
+- Ponto de referência: ao lado da Caixa Econômica Federal de Itacibá, em cima do restaurante Point do Drinks (segundo pavimento)
+- Link do mapa: https://maps.app.goo.gl/cYn4eSR4kg9XKkXR9
+- Como chegar e estacionar: estacionamento na rua, em frente à clínica
+- Dias e horários de atendimento: segunda a sexta, das 8h30 às 18h; sábado, das 8h30 às 11h
 
 ## Valores e pagamento
-- Avaliação inicial: [valor]
-- Convênios odontológicos aceitos: [lista] (o que cada um cobre fica em tabela-de-procedimentos.md)
-- Formas de pagamento: [ex.: Pix, cartão em até X vezes]
-- Desconto à vista: [ex.: nenhum, ou X%]
-- Parcelamento: [ex.: cartão em até X vezes sem juros; boleto em até X vezes]
-- Sinal para iniciar tratamento: [ex.: nenhum, ou X% do total]
+- Avaliação inicial: sem custo (a clínica não cobra avaliação)
+- Convênios odontológicos aceitos: nenhum. O atendimento é só particular.
+- Formas de pagamento: cartão de crédito, cartão de débito, Pix, criptomoeda e dinheiro
+- Desconto à vista: a combinar com o dentista (não informar percentual ao paciente)
+- Parcelamento: em até 10x sem juros
+- Sinal para iniciar tratamento: sim, valor a combinar com o dentista (não informar valor ao paciente)
 - Valores de tratamento: só depois da avaliação, pelo orçamento.
 
 ## Orçamentos
@@ -61,10 +62,17 @@
 - Outros pontos que o(a) dentista quer ver no topo do resumo: [ex.: uso de cigarro, apneia, ansiedade com dentista]
 
 ## O que trazer na primeira consulta
-- [ex.: documento com foto, carteirinha do convênio, radiografias antigas]
+- Exames (radiografias, tomografias ou outros), caso tenha algum
+
+## Respostas prontas
+- Pasta do Google Drive: clínica odontológica Itacibá
+> O WhatsApp procura nessa pasta (pelo conector do Google Drive) antes de responder uma dúvida administrativa. Um documento por assunto, com o assunto no nome.
+
+## Documentos
+- Prazo aprovado para receita, atestado ou relatório: [deixe em branco se não quiser que o WhatsApp informe prazo]
 
 ## Acesso à Clinicorp
-- Modo de acesso à Clinicorp: [sem API / conector]
+- Modo de acesso à Clinicorp: sem API
 > "sem API": os agentes pedem que você cole agenda, parcelas e orçamentos na conversa. "conector": os agentes consultam a Clinicorp pelo conector clinicorp-mcp (exige o módulo API Externa).
 
 ## IDs na Clinicorp

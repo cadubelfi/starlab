@@ -72,7 +72,7 @@
 - Prazo aprovado para receita, atestado ou relatório: [deixe em branco se não quiser que o WhatsApp informe prazo]
 
 ## Acesso à Clinicorp
-- Modo de acesso à Clinicorp: [sem API / conector]
+- Modo de acesso à Clinicorp: sem API
 > "sem API": os agentes pedem que você cole agenda, parcelas e orçamentos na conversa. "conector": os agentes consultam a Clinicorp pelo conector clinicorp-mcp (exige o módulo API Externa).
 
 ## IDs na Clinicorp

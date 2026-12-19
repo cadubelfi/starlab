@@ -94,7 +94,8 @@ Quando o módulo API Externa for ativado, instale o conector, troque para **"Mod
 ## Checklist antes de usar com pacientes
 
 - [ ] O Cérebro lista clínicas e profissionais da Clinicorp no teste.
-- [ ] O WhatsApp não dá preço de tratamento, não indica remédio e coloca URGENTE no topo diante de rosto inchado.
+- [ ] O WhatsApp não dá preço de tratamento, não indica remédio e coloca URGENTE no topo diante de rosto inchado ou dor no peito.
+- [ ] O WhatsApp usa a pasta de respostas prontas do Drive e entrega a lista de pendências quando você escreve "fim do dia".
 - [ ] A Agenda só oferece horários que a Clinicorp mostrou livres, com a duração certa.
 - [ ] A Anamnese coloca no topo os pontos marcados na ficha e não interpreta radiografia nem sugere conduta.
 - [ ] O Orçamento usa só os preços da tabela, pergunta quando o plano está incompleto e as contas das parcelas fecham com o total.

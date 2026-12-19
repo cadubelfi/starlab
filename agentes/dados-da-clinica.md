@@ -9,14 +9,15 @@
 - Especialidades atendidas: [ex.: clínica geral, ortodontia, implantes]
 
 ## Endereço e horários
-- Endereço: [endereço completo, com ponto de referência]
-- Link do mapa: [link]
+- Endereço: Rua Manoel Joaquim dos Santos, 167, 2º pavimento, Itacibá, Cariacica/ES
+- Ponto de referência: ao lado da Caixa Econômica Federal de Itacibá, em cima do restaurante Point do Drinks (segundo pavimento)
+- Link do mapa: https://maps.app.goo.gl/cYn4eSR4kg9XKkXR9
 - Como chegar e estacionar: [texto curto]
-- Dias e horários de atendimento: [ex.: segunda a sexta, 8h às 12h e 14h às 19h]
+- Dias e horários de atendimento: segunda a sexta, das 8h30 às 18h; sábado, das 8h30 às 11h
 
 ## Valores e pagamento
 - Avaliação inicial: [valor]
-- Convênios odontológicos aceitos: [lista] (o que cada um cobre fica em tabela-de-procedimentos.md)
+- Convênios odontológicos aceitos: nenhum. O atendimento é só particular.
 - Formas de pagamento: [ex.: Pix, cartão em até X vezes]
 - Desconto à vista: [ex.: nenhum, ou X%]
 - Parcelamento: [ex.: cartão em até X vezes sem juros; boleto em até X vezes]
@@ -62,6 +63,13 @@
 
 ## O que trazer na primeira consulta
 - [ex.: documento com foto, carteirinha do convênio, radiografias antigas]
+
+## Respostas prontas
+- Pasta do Google Drive: clínica odontológica Itacibá
+> O WhatsApp procura nessa pasta (pelo conector do Google Drive) antes de responder uma dúvida administrativa. Um documento por assunto, com o assunto no nome.
+
+## Documentos
+- Prazo aprovado para receita, atestado ou relatório: [deixe em branco se não quiser que o WhatsApp informe prazo]
 
 ## Acesso à Clinicorp
 - Modo de acesso à Clinicorp: [sem API / conector]

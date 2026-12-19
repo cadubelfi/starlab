@@ -62,7 +62,7 @@
 - Outros pontos que o(a) dentista quer ver no topo do resumo: [ex.: uso de cigarro, apneia, ansiedade com dentista]
 
 ## O que trazer na primeira consulta
-- [ex.: documento com foto, carteirinha do convênio, radiografias antigas]
+- Exames (radiografias, tomografias ou outros), caso tenha algum
 
 ## Respostas prontas
 - Pasta do Google Drive: clínica odontológica Itacibá

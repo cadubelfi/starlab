@@ -5,7 +5,7 @@
 
 ## Identificação
 - Nome da clínica: Clínica Odontológica Itacibá
-- Dentista responsável: [nome], CRO [número/UF]
+- Dentista responsável: Dr. Carlos Eduardo Belfi, CRO-ES 3038
 - Especialidades atendidas: [ex.: clínica geral, ortodontia, implantes]
 
 ## Endereço e horários

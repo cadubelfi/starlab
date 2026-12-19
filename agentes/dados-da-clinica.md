@@ -18,7 +18,7 @@
 ## Valores e pagamento
 - Avaliação inicial: sem custo (a clínica não cobra avaliação)
 - Convênios odontológicos aceitos: nenhum. O atendimento é só particular.
-- Formas de pagamento: [ex.: Pix, cartão em até X vezes]
+- Formas de pagamento: cartão de crédito, cartão de débito, Pix, criptomoeda e dinheiro
 - Desconto à vista: [ex.: nenhum, ou X%]
 - Parcelamento: [ex.: cartão em até X vezes sem juros; boleto em até X vezes]
 - Sinal para iniciar tratamento: [ex.: nenhum, ou X% do total]

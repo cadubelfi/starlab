@@ -16,7 +16,7 @@
 - Dias e horários de atendimento: segunda a sexta, das 8h30 às 18h; sábado, das 8h30 às 11h
 
 ## Valores e pagamento
-- Avaliação inicial: [valor]
+- Avaliação inicial: sem custo (a clínica não cobra avaliação)
 - Convênios odontológicos aceitos: nenhum. O atendimento é só particular.
 - Formas de pagamento: [ex.: Pix, cartão em até X vezes]
 - Desconto à vista: [ex.: nenhum, ou X%]

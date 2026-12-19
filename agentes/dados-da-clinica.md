@@ -21,7 +21,7 @@
 - Formas de pagamento: cartão de crédito, cartão de débito, Pix, criptomoeda e dinheiro
 - Desconto à vista: a combinar com o dentista (não informar percentual ao paciente)
 - Parcelamento: em até 10x sem juros
-- Sinal para iniciar tratamento: sim. Valor ou percentual: [ex.: X% do total, ou a combinar com o dentista]
+- Sinal para iniciar tratamento: sim, valor a combinar com o dentista (não informar valor ao paciente)
 - Valores de tratamento: só depois da avaliação, pelo orçamento.
 
 ## Orçamentos

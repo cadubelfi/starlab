@@ -20,7 +20,7 @@
 - Convênios odontológicos aceitos: nenhum. O atendimento é só particular.
 - Formas de pagamento: cartão de crédito, cartão de débito, Pix, criptomoeda e dinheiro
 - Desconto à vista: [ex.: nenhum, ou X%]
-- Parcelamento: [ex.: cartão em até X vezes sem juros; boleto em até X vezes]
+- Parcelamento: em até 10x sem juros
 - Sinal para iniciar tratamento: [ex.: nenhum, ou X% do total]
 - Valores de tratamento: só depois da avaliação, pelo orçamento.
 
